@@ -73,6 +73,24 @@
   .c4 { border-top: 6px solid #e07a2f; } .c4 .imgbox { background: linear-gradient(180deg, #3a1a0c, #241005); }
   .num-badge { position: absolute; top: -20px; right: 18px; width: 42px; height: 42px; border-radius: 50%; color: #2e1403; background: linear-gradient(135deg, #f2c063, #d98a2b); font-weight: 800; display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 16px rgba(0,0,0,.18); }
 
+  /* ============ HAR BUSINESS PAR CHALEGA (types grid) ============ */
+  .types { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  @media (max-width: 640px) { .types { grid-template-columns: 1fr; } }
+  .typecard { background: #fff; border-radius: 20px; overflow: hidden; box-shadow: 0 12px 30px rgba(74,20,8,.11); transition: transform .35s ease, box-shadow .35s ease; }
+  .typecard:hover { transform: translateY(-7px); box-shadow: 0 22px 42px rgba(74,20,8,.17); }
+  .typecard img { width: 100%; display: block; transition: transform .5s ease; }
+  .typecard:hover img { transform: scale(1.03); }
+  .typecard .tbody { padding: 16px 18px 20px; }
+  .typecard h3 { font-size: 19px; margin-bottom: 4px; }
+  .typecard p { color: #6d5942; font-size: 14px; line-height: 1.55; }
+  .t-cafe { border-top: 6px solid #d9a84e; }
+  .t-coach { border-top: 6px solid #2b55a3; }
+  .t-salon { border-top: 6px solid #c2497a; }
+  .t-gym { border-top: 6px solid #2b9e57; }
+  .t-hotel { border-top: 6px solid #7a2d12; }
+  .t-photo { border-top: 6px solid #5b2a86; }
+  .t-dance { border-top: 6px solid #a82b7a; }
+
   /* ============ SHOWCASE BAND (dark navy, alag style) ============ */
   .showcase { background: radial-gradient(circle at 15% 20%, rgba(59,130,246,.35), transparent 45%), linear-gradient(150deg, #12284b, #0a1a33); color: #eaf1ff; }
   .showcase h2 { color: #fff; }
@@ -192,6 +210,42 @@
           <h3>Instagram Post Design</h3>
           <p>Ready-to-post premium design jisme offer gold badge me bada-bada dikhega — "Garam Masala Chai Sirf Rs. 15". Post karo aur grahak WhatsApp par order karein.</p>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HAR BUSINESS PAR CHALEGA -->
+  <section class="wrap" style="padding-top:8px;">
+    <h2 class="reveal">Har business par chalega</h2>
+    <p class="sub reveal d1">Sirf hotel ya restaurant nahi — cafe, coaching, salon, gym, dance class, hotel ya photo studio, har kaam ke hisaab se design badlega. Menu card ki jagah salon/gym/coaching/dance me service aur price wala card banega, same premium style me.</p>
+    <div class="types">
+      <div class="typecard t-cafe reveal">
+        <img src="website-cover.png" alt="Cafe restaurant website">
+        <div class="tbody"><h3>Cafe / Restaurant</h3><p>Menu + Price List, WhatsApp Order Button, Photo Gallery</p></div>
+      </div>
+      <div class="typecard t-coach reveal d1">
+        <img src="kcc-cover.png" alt="Coaching classes website">
+        <div class="tbody"><h3>Coaching Classes</h3><p>Courses ki List, Fees + Batch Timing, Admission Enquiry Button</p></div>
+      </div>
+      <div class="typecard t-salon reveal">
+        <img src="salon-cover.png" alt="Salon website">
+        <div class="tbody"><h3>Salon / Parlour</h3><p>Services + Price List, Photo Gallery, WhatsApp Booking Button</p></div>
+      </div>
+      <div class="typecard t-gym reveal d1">
+        <img src="gym-cover.png" alt="Gym website">
+        <div class="tbody"><h3>Gym / Fitness</h3><p>Membership Fees, Batch Timing, WhatsApp Enquiry Button</p></div>
+      </div>
+      <div class="typecard t-hotel reveal d2">
+        <img src="hotel-cover.png" alt="Hotel lodge website">
+        <div class="tbody"><h3>Hotel / Lodge</h3><p>Room ki Jaankari, Location/Map, WhatsApp Booking Button</p></div>
+      </div>
+      <div class="typecard t-photo reveal d3">
+        <img src="photo-cover.png" alt="Photo studio website">
+        <div class="tbody"><h3>Photo Studio</h3><p>Wedding Photo Gallery, Shoot Price List, WhatsApp Date Booking</p></div>
+      </div>
+      <div class="typecard t-dance reveal d1">
+        <img src="dance-cover.png" alt="Dance class website">
+        <div class="tbody"><h3>Dance Class / Academy</h3><p>Dance Styles ki List, Batch Timing + Fees, WhatsApp Admission Button</p></div>
       </div>
     </div>
   </section>

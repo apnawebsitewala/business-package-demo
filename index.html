@@ -91,6 +91,19 @@
   .t-photo { border-top: 6px solid #5b2a86; }
   .t-dance { border-top: 6px solid #a82b7a; }
 
+  /* ============ MERE DUSRE KAAM (purple band, alag style) ============ */
+  .other-band { background: radial-gradient(circle at 85% 10%, rgba(217,70,180,.32), transparent 45%), linear-gradient(150deg, #2a1650, #150a2e); color: #f2ecff; }
+  .other-band h2 { color: #fff; }
+  .other-band .sub { color: #cbbfe8; }
+  .os-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  @media (max-width: 640px) { .os-grid { grid-template-columns: 1fr; } }
+  .ocard { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.18); border-radius: 22px; padding: 18px; transition: transform .3s ease; }
+  .ocard:hover { transform: translateY(-6px); }
+  .ocard img, .ocard video { width: 100%; border-radius: 16px; display: block; margin-bottom: 14px; }
+  .ocard h3 { color: #fff; font-size: 20px; margin-bottom: 6px; }
+  .ocard p { color: #ddd2f7; font-size: 14px; line-height: 1.6; margin-bottom: 14px; }
+  .osbtn { display: inline-block; background: linear-gradient(135deg, #f2c063, #d98a2b); color: #2e1403; font-weight: 800; text-decoration: none; padding: 11px 20px; border-radius: 999px; font-size: 14px; }
+
   /* ============ SHOWCASE BAND (dark navy, alag style) ============ */
   .showcase { background: radial-gradient(circle at 15% 20%, rgba(59,130,246,.35), transparent 45%), linear-gradient(150deg, #12284b, #0a1a33); color: #eaf1ff; }
   .showcase h2 { color: #fff; }
@@ -247,6 +260,38 @@
       <div class="typecard t-dance reveal d1">
         <img src="dance-cover.png" alt="Dance class website">
         <div class="tbody"><h3>Dance Class / Academy</h3><p>Dance Styles ki List, Batch Timing + Fees, WhatsApp Admission Button</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MERE DUSRE KAAM -->
+  <section class="band other-band">
+    <div class="band-inner">
+      <h2 class="reveal">Mere Dusre Kaam</h2>
+      <p class="sub reveal d1">Website ke alawa main ye sab bhi banata hu — neeche sab ke live sample dikh rahe hain, khud dekh lo main kya kya banaya hai aur bana sakta hu.</p>
+      <div class="os-grid">
+        <div class="ocard reveal">
+          <img src="safar-cover.png" alt="Safar trip planner app">
+          <h3>Mobile App — Safar</h3>
+          <p>Android trip planner app jisme multi-city plan, budget, hotel estimate, booking links aur kharche ka hisaab (budget vs asal kharcha) banta hai. Flutter se banaya hai.</p>
+          <a class="osbtn" href="https://apnawebsitewala.github.io/safar-demo/" target="_blank">App Demo Dekho</a>
+        </div>
+        <div class="ocard reveal d1">
+          <h3>WordPress Website</h3>
+          <p>WordPress par website banana seekha hai aur meri practice site live chal rahi hai — theme lagana, page aur post banana, logo, menu aur button lagana sab.</p>
+          <a class="osbtn" href="https://apnawebsitewala.wordpress.com/" target="_blank">Live Site Dekho</a>
+        </div>
+        <div class="ocard reveal d2">
+          <video controls playsinline preload="metadata" poster="insta-post.png" src="promo.mp4"></video>
+          <h3>Promo Video / Reels</h3>
+          <p>Instagram ke liye premium promo video with music aur animation — dukaan ki offer video me dikhao, grahak turant samjhega.</p>
+          <a class="osbtn" href="https://www.instagram.com/apnawebsitewala/" target="_blank">Instagram par Dekho</a>
+        </div>
+        <div class="ocard reveal d3">
+          <h3>Website Service on Fiverr</h3>
+          <p>Meri Fiverr gig live hai — wahan se order karoge to payment safe rahegi aur delivery time fixed milega. Basic package $80 se shuru hota hai.</p>
+          <a class="osbtn" href="https://www.fiverr.com/apnawebsitewala/build-a-small-business-website-with-whatsapp-order-button" target="_blank">Fiverr Gig Dekho</a>
+        </div>
       </div>
     </div>
   </section>
